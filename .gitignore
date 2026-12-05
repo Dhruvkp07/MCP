@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.tsbuildinfo
+coverage/
+work/
+outputs/
+.vercel/
+supabase/.temp/
+supabase/.branches/
